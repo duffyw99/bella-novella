@@ -20,6 +20,9 @@
 /recordings/*
 !/recordings/.gitkeep
 
+# --- IDE workspace preferences -----------------------------------------------
+*.code-workspace
+
 # NOTE: bin/ lib/ mod/ include/ (aarch64 binaries), prompts/ (custom voice
 # prompts), fonts/, htdocs/, certs/, conf/, scripts/ are intentionally
 # tracked so this repo can fully redeploy the Raspberry Pi.
